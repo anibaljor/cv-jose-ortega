@@ -314,7 +314,7 @@ body {
     break-inside: avoid; padding: 22px 24px 16px;
     -webkit-print-color-adjust: exact; print-color-adjust: exact;
   }
-  .header-flex { gap: 18px; }
+  .header-flex { gap: 18px; display: flex; flex-direction: row; align-items: center; }
   .photo { width: 88px; height: 88px; border-width: 2px; }
   .main-content { padding: 18px 24px; }
   .name { font-size: 1.7em; margin-bottom: 3px; }
