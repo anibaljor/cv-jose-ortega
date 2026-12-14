@@ -3,7 +3,7 @@ import Link from 'next/link'
 
 export const metadata: Metadata = {
   title: 'Aníbal José Ortega — CV',
-  description: 'Sr. Automation & Agentic AI Specialist | GenAI Engineer | Intelligent Automation',
+  description: 'Data & AI Solutions | Automation & Agentic AI | Oil & Gas Upstream',
 }
 
 const PHOTO_URL = '/photo.jpg'
@@ -19,16 +19,16 @@ export default function LandingPage() {
           </div>
           <h1 style={styles.name}>Aníbal José Ortega</h1>
           <p style={styles.title}>
-            Sr. Automation &amp; Agentic AI Specialist
+            Data &amp; AI Solutions · Oil &amp; Gas Upstream
             <br />
-            GenAI Engineer · Intelligent Automation
+            Automation &amp; Agentic AI · Petroleum Engineer
           </p>
         </div>
 
         <div style={styles.body}>
           <p style={styles.blurb}>
-            Specialized in agentic AI, conversational workflows, and end-to-end intelligent automation.
-            Recent experience at MODO, NaranjaX, and Pro Mujer in banking, fintech, and CX environments.
+            Data and AI solutions for the energy industry, backed by experience in agentic AI and intelligent automation.
+            Currently at YPF. Previously MODO, NaranjaX, and Pro Mujer.
           </p>
 
           <div style={styles.btnRow}>

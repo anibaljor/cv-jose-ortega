@@ -3,7 +3,7 @@ import './globals.css'
 
 export const metadata: Metadata = {
   title: 'Aníbal José Ortega — CV',
-  description: 'Sr. Automation & Agentic AI Specialist | GenAI Engineer | Intelligent Automation',
+  description: 'Data & AI Solutions | Automation & Agentic AI | Oil & Gas Upstream',
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

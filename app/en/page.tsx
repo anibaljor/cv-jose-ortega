@@ -2,9 +2,9 @@ import type { Metadata } from 'next'
 import CV from '../components/CV'
 
 export const metadata: Metadata = {
-  title: 'Aníbal José Ortega — CV | Sr. Automation & Agentic AI Specialist',
+  title: 'Aníbal José Ortega — CV | Data & AI Solutions · Oil & Gas Upstream',
   description:
-    'CV of Aníbal José Ortega — Sr. Automation & Agentic AI Specialist with experience in banking, fintech and CX environments (MODO, NaranjaX, Pro Mujer).',
+    'CV of Aníbal José Ortega — Data & AI Solutions Specialist at YPF. Petroleum Engineer with experience in Oil & Gas, agentic AI and intelligent automation.',
 }
 
 export default function EnPage() {

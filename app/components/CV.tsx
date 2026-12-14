@@ -48,7 +48,7 @@ interface CVData {
 
 const data: Record<Lang, CVData> = {
   en: {
-    subtitle: 'Sr. Automation & Agentic AI Specialist | GenAI Engineer | Intelligent Automation',
+    subtitle: 'Data & AI Solutions | Automation & Agentic AI Engineer | Oil & Gas Upstream | Petroleum Engineer',
     locationLabel: 'La Plata, Argentina · Remote / Hybrid',
     printLabel: '🖨 Print / Save PDF',
     expandLabel: 'Details',
@@ -56,7 +56,7 @@ const data: Record<Lang, CVData> = {
     sections: {
       summary: 'Professional Summary',
       summaryText:
-        'Engineer with solid expertise in <strong>intelligent automation, agentic AI platforms, and end-to-end systems</strong>, combining cloud, desktop, and web solutions. Focused on <strong>banking, fintech, finance, and CX</strong> environments — recent experience spans a digital payments platform (MODO), a leading credit card fintech (NaranjaX), and a financial inclusion organization (Pro Mujer). Designs and delivers automation and AI solutions that integrate with <strong>CRM, ERP, legal, compliance, and customer-facing systems</strong> in regulated industries. Proficient in <strong>AI-assisted development workflows</strong>, leveraging Claude Code, GitHub Copilot, and agentic coding environments to accelerate delivery and maintain high code quality in complex projects.',
+        'Petroleum Engineer with a professional path spanning the energy industry, software development, <strong>intelligent automation, and agentic AI</strong>. Currently at <strong>YPF</strong>, developing <strong>data and AI solutions for Oil &amp; Gas Upstream</strong>: operational efficiency, process optimization, and decision-making. Started combining engineering and AI at PDVSA-INTEVEP with an expert system for diagnosing excessive water production in oil wells. Brings solid experience delivering end-to-end automation and AI in <strong>banking, fintech, and CX</strong> (MODO, NaranjaX, Pro Mujer), integrated with <strong>CRM, ERP, legal, compliance, and customer-facing systems</strong>. Proficient in <strong>AI-assisted development workflows</strong> (Claude Code, GitHub Copilot).',
       experience: 'Professional Experience',
       skills: 'Technical Skills',
       education: 'Education',
@@ -64,9 +64,22 @@ const data: Record<Lang, CVData> = {
     },
     jobs: [
       {
+        title: 'Data Solutions Specialist',
+        company: 'YPF S.A. — Buenos Aires Metro Area',
+        date: 'Oct 2026 - Present',
+        intro:
+          'Developing data and AI solutions to support operational efficiency, process optimization, and competitiveness across the Oil & Gas Upstream business.',
+        bullets: [
+          'Design and development of <strong>data-driven and AI solutions</strong> for operational analytics in Oil & Gas Upstream.',
+          'Application of <strong>machine learning and intelligent automation</strong> to process optimization and decision-making.',
+          'Bridging petroleum engineering domain knowledge with software, data, and cloud technologies.',
+        ],
+        tech: 'Python, SQL, Cloud, Machine Learning, Intelligent Automation, AI',
+      },
+      {
         title: 'Sr. Automation & Agentic AI Specialist',
         company: 'MODO — Buenos Aires Metro Area · Hybrid',
-        date: 'Apr 2026 - Present',
+        date: 'Apr 2026 - Oct 2026',
         intro:
           'Designing and evolving AI agents, conversational workflows, and automation solutions within the CX organization to improve customer experience, agent productivity, and decision-making across digital channels.',
         bullets: [
@@ -138,8 +151,12 @@ const data: Record<Lang, CVData> = {
     ],
     skillCategories: [
       {
+        name: 'Oil & Gas Upstream',
+        tags: ['Petroleum Engineering', 'Production Optimization', 'Water Production Control', 'Numerical Simulation', 'Operational Analytics'],
+      },
+      {
         name: 'AI & Automation',
-        tags: ['Agentic AI', 'GenAI', 'Human-in-the-Loop', 'Intelligent Automation', 'RPA', 'Conversational AI', 'AgentForce', 'Agentic Workflows'],
+        tags: ['Machine Learning', 'Agentic AI', 'GenAI', 'Human-in-the-Loop', 'Intelligent Automation', 'RPA', 'Conversational AI', 'AgentForce', 'Agentic Workflows'],
       },
       {
         name: 'Platforms & Cloud',
@@ -160,13 +177,13 @@ const data: Record<Lang, CVData> = {
       'Engineering degree with a focus on reservoir engineering and production optimization. Foundation in numerical simulation, applied physics, and systems thinking — later transferred to AI, automation, and software engineering.',
     additionalItems: [
       { title: 'Languages', body: 'Spanish: Native<br/>English: B1–B2 (Professional)' },
-      { title: 'Target Roles', body: 'AI Engineer · Agentic AI Specialist · GenAI Engineer · Intelligent Automation · Digital Transformation' },
+      { title: 'Areas of Interest', body: 'Data &amp; AI for the energy industry · Operational analytics · AI agents and intelligent automation · Process optimization' },
       { title: 'Work Mode', body: 'Remote · Hybrid · Open to relocation within LATAM' },
     ],
   },
 
   es: {
-    subtitle: 'Sr. Automation & Agentic AI Specialist | Ingeniero GenAI | Automatización Inteligente',
+    subtitle: 'Soluciones de Datos e IA | Automatización e IA Agéntica | Oil & Gas Upstream | Ingeniero de Petróleo',
     locationLabel: 'La Plata, Argentina · Remoto / Híbrido',
     printLabel: '🖨 Imprimir / Guardar PDF',
     expandLabel: 'Ver detalle',
@@ -174,7 +191,7 @@ const data: Record<Lang, CVData> = {
     sections: {
       summary: 'Perfil Profesional',
       summaryText:
-        'Ingeniero con sólida experiencia en <strong>automatización inteligente, plataformas de IA agéntica y sistemas end-to-end</strong>, combinando soluciones cloud, desktop y web. Con foco en <strong>entornos bancarios, fintech, finanzas y CX</strong> — experiencia reciente en una plataforma de pagos digitales (MODO), una fintech líder de tarjetas de crédito (NaranjaX) y una organización de inclusión financiera (Pro Mujer). Diseña y entrega soluciones de automatización e IA que se integran con <strong>CRM, ERP, sistemas legales, compliance y canales de atención al cliente</strong> en industrias reguladas. Experto en <strong>flujos de desarrollo asistidos por IA</strong>, utilizando Claude Code, GitHub Copilot y entornos de codificación agéntica para acelerar la entrega y mantener alta calidad de código en proyectos complejos.',
+        'Ingeniero de Petróleo con una trayectoria que abarca la industria energética, el desarrollo de software, la <strong>automatización inteligente y la IA agéntica</strong>. Actualmente en <strong>YPF</strong>, desarrollando <strong>soluciones de datos e IA para Oil &amp; Gas Upstream</strong>: eficiencia operativa, optimización de procesos y toma de decisiones. Empecé a combinar ingeniería e IA en PDVSA-INTEVEP con un sistema experto para diagnosticar la producción excesiva de agua en pozos de petróleo. Aporto experiencia sólida en soluciones end-to-end de automatización e IA en <strong>banca, fintech y CX</strong> (MODO, NaranjaX, Pro Mujer), integradas con <strong>CRM, ERP, sistemas legales, compliance y canales de atención al cliente</strong>. Experto en <strong>flujos de desarrollo asistidos por IA</strong> (Claude Code, GitHub Copilot).',
       experience: 'Experiencia Profesional',
       skills: 'Habilidades Técnicas',
       education: 'Educación',
@@ -182,9 +199,22 @@ const data: Record<Lang, CVData> = {
     },
     jobs: [
       {
+        title: 'Data Solutions Specialist',
+        company: 'YPF S.A. — Buenos Aires y alrededores',
+        date: 'Oct 2026 - Actualidad',
+        intro:
+          'Desarrollo de soluciones de datos e IA para mejorar la eficiencia operativa, la optimización de procesos y la competitividad en el negocio Oil & Gas Upstream.',
+        bullets: [
+          'Diseño y desarrollo de <strong>soluciones basadas en datos e IA</strong> para analítica operativa en Upstream.',
+          'Aplicación de <strong>machine learning y automatización inteligente</strong> para la optimización de procesos y la toma de decisiones.',
+          'Articulación del conocimiento de ingeniería de petróleo con tecnologías de software, datos y cloud.',
+        ],
+        tech: 'Python, SQL, Cloud, Machine Learning, Automatización Inteligente, IA',
+      },
+      {
         title: 'Sr. Automation & Agentic AI Specialist',
         company: 'MODO — Buenos Aires y alrededores · Híbrido',
-        date: 'Abr 2026 - Actualidad',
+        date: 'Abr 2026 - Oct 2026',
         intro:
           'Diseño y evolución de agentes de IA, flujos conversacionales y soluciones de automatización dentro de la organización CX para mejorar la experiencia del cliente, la productividad de los agentes y la toma de decisiones en canales digitales.',
         bullets: [
@@ -256,8 +286,12 @@ const data: Record<Lang, CVData> = {
     ],
     skillCategories: [
       {
+        name: 'Oil & Gas Upstream',
+        tags: ['Ingeniería de Petróleo', 'Optimización de la Producción', 'Control de Producción de Agua', 'Simulación Numérica', 'Analítica Operativa'],
+      },
+      {
         name: 'IA & Automatización',
-        tags: ['IA Agéntica', 'GenAI', 'Human-in-the-Loop', 'Automatización Inteligente', 'RPA', 'IA Conversacional', 'AgentForce', 'Workflows Agénticos'],
+        tags: ['Machine Learning', 'IA Agéntica', 'GenAI', 'Human-in-the-Loop', 'Automatización Inteligente', 'RPA', 'IA Conversacional', 'AgentForce', 'Workflows Agénticos'],
       },
       {
         name: 'Plataformas & Cloud',
@@ -278,7 +312,7 @@ const data: Record<Lang, CVData> = {
       'Carrera de ingeniería con foco en ingeniería de yacimientos y optimización de producción. Base en simulación numérica, física aplicada y pensamiento sistémico — luego trasladados a IA, automatización e ingeniería de software.',
     additionalItems: [
       { title: 'Idiomas', body: 'Español: Nativo<br/>Inglés: B1–B2 (Profesional)' },
-      { title: 'Roles Objetivo', body: 'Ingeniero IA · Especialista Agentic AI · Ingeniero GenAI · Automatización Inteligente · Transformación Digital' },
+      { title: 'Áreas de Interés', body: 'Datos e IA para la industria energética · Analítica operativa · Agentes de IA y automatización inteligente · Optimización de procesos' },
       { title: 'Modalidad', body: 'Remoto · Híbrido · Abierto a reubicación en LATAM' },
     ],
   },
